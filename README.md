@@ -76,7 +76,7 @@ The infinite square well is defined by
 
 $$
 V(x)=
-\left\{
+\left \{
 \begin{array}{11}
 0, & 0<x<L \\
 \infty, & \text{otherwise}
