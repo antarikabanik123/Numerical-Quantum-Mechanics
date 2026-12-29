@@ -1,0 +1,45 @@
+Grid points: 500
+Grid spacing: 0.002004008016032064
+Hamiltonian shape: (498, 498)
+
+First five numerical energy levels:
+E1 = 4.93478590061683
+E2 = 19.7389480038593
+E3 = 44.41189952199341
+E4 = 78.95266250124956
+E5 = 123.35986786061936
+
+Comparison of energy levels:
+n=1: Numerical=4.934786, Analytical=4.934802, Error=0.000330%
+n=2: Numerical=19.738948, Analytical=19.739209, Error=0.001321%
+n=3: Numerical=44.411900, Analytical=44.413220, Error=0.002973%
+n=4: Numerical=78.952663, Analytical=78.956835, Error=0.005285%
+n=5: Numerical=123.359868, Analytical=123.370055, Error=0.008257%
+N = 50, Energy = 4.933112, Error = 0.034250%
+N = 100, Energy = 4.934388, Error = 0.008391%
+N = 200, Energy = 4.934700, Error = 0.002077%
+N = 500, Energy = 4.934786, Error = 0.000330%
+N = 1000, Energy = 4.934798, Error = 0.000082%
+Expectation value comparison
+
+<x>   : Numerical = 0.500000, Analytical = 0.500000
+<x^2> : Numerical = 0.282673, Analytical = 0.282673
+<p>   : Numerical = -0.000000e+00, Analytical = 0.000000e+00
+<p^2> : Numerical = 9.869474, Analytical = 9.869604
+
+Uncertainty comparison
+
+Delta x : Numerical = 0.180756, Analytical = 0.180756
+Delta p : Numerical = 3.141572, Analytical = 3.141593
+Delta x Delta p : Numerical = 0.567858, Analytical = 0.567862
+hbar/2 = 0.500000
+
+Percentage errors
+
+<x>       error = 1.942890e-12%
+<x^2>     error = 0.000000%
+<p>       absolute error = 0.000000e+00
+<p^2>     error = 0.001321%
+Delta x   error = 0.000000%
+Delta p   error = 0.000661%
+Delta x Delta p error = 0.000661%
