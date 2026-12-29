@@ -94,12 +94,12 @@ and
 ```
 
 The analytical energy levels are
-
+```math
 $$
 E_n=
 \frac{n^2\pi^2\hbar^2}{2mL^2}
 $$
-
+```
 with
 
 ```math
