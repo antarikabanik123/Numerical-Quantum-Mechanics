@@ -76,11 +76,11 @@ The infinite square well is defined by
 
 $$
 V(x)=
-\left \{
-\begin{array}{11}
+\left\{
+\begin{matrix}
 0, & 0<x<L \\
 \infty, & \text{otherwise}
-\end{array}
+\end{matrix}
 \right.
 $$
 
