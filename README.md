@@ -73,9 +73,13 @@ The eigenvalues represent the allowed energy levels, while the corresponding eig
 
 The infinite square well is defined by
 
-
+```math
 $$
-V(x) = \{\,0,\;0<x<L;\quad \infty,\;\text{otherwise}
+V(x) = 0,\quad 0<x<L
+$$
+```
+$$
+V(x) = \infty,\quad \text{otherwise}
 $$
 
 The wavefunction must satisfy the boundary conditions
