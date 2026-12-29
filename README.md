@@ -31,11 +31,11 @@ The main objectives of this project are:
 # 1. Numerical Method
 
 The time-independent Schrödinger equation is
-
+```math
 $$
 \hat{H}\psi(x)=E\psi(x)
 $$
-
+```
 where the Hamiltonian is
 
 ```math
@@ -74,11 +74,13 @@ The eigenvalues represent the allowed energy levels, while the corresponding eig
 The infinite square well is defined by
 
 ```math
+$$
 V(x)=
 \begin{cases}
 0, & 0<x<L\\
 \infty, & \text{otherwise}
 \end{cases}
+$$
 ```
 
 The wavefunction must satisfy the boundary conditions
