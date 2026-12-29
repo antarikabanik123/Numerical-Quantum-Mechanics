@@ -75,7 +75,7 @@ The infinite square well is defined by
 
 
 $$
-V(x) = 0,\quad 0<x<L
+V(x) = 0,\quad \text{0<x<L}
 $$
 
 $$
