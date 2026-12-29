@@ -1,8 +1,11 @@
+Results of Infinite potential well
+
 Grid points: 500
 Grid spacing: 0.002004008016032064
 Hamiltonian shape: (498, 498)
 
 First five numerical energy levels:
+
 E1 = 4.93478590061683
 E2 = 19.7389480038593
 E3 = 44.41189952199341
@@ -10,16 +13,20 @@ E4 = 78.95266250124956
 E5 = 123.35986786061936
 
 Comparison of energy levels:
+
 n=1: Numerical=4.934786, Analytical=4.934802, Error=0.000330%
 n=2: Numerical=19.738948, Analytical=19.739209, Error=0.001321%
 n=3: Numerical=44.411900, Analytical=44.413220, Error=0.002973%
 n=4: Numerical=78.952663, Analytical=78.956835, Error=0.005285%
 n=5: Numerical=123.359868, Analytical=123.370055, Error=0.008257%
+
+
 N = 50, Energy = 4.933112, Error = 0.034250%
 N = 100, Energy = 4.934388, Error = 0.008391%
 N = 200, Energy = 4.934700, Error = 0.002077%
 N = 500, Energy = 4.934786, Error = 0.000330%
 N = 1000, Energy = 4.934798, Error = 0.000082%
+
 Expectation value comparison
 
 <x>   : Numerical = 0.500000, Analytical = 0.500000
@@ -43,3 +50,63 @@ Percentage errors
 Delta x   error = 0.000000%
 Delta p   error = 0.000661%
 Delta x Delta p error = 0.000661%
+
+
+REsults of Harmonic Oscillator
+
+Hamiltonian shape: (498, 498)
+
+First five numerical energy levels:
+
+E_0 = 0.499987
+E_1 = 1.499937
+E_2 = 2.499837
+E_3 = 3.499687
+E_4 = 4.499498
+
+Comparison of energy levels:
+
+n=0: Numerical=0.499987, Analytical=0.500000, Error=0.002510%
+n=1: Numerical=1.499937, Analytical=1.500000, Error=0.004183%
+n=2: Numerical=2.499837, Analytical=2.500000, Error=0.006523%
+n=3: Numerical=3.499687, Analytical=3.500000, Error=0.008930%
+n=4: Numerical=4.499498, Analytical=4.500000, Error=0.011155%
+
+
+N = 50, Energy = 0.49869504, Error = 2.609911e-01%
+N = 100, Energy = 0.49968095, Error = 6.380973e-02%
+N = 200, Energy = 0.49992108, Error = 1.578491e-02%
+N = 500, Energy = 0.49998745, Error = 2.510078e-03%
+N = 1000, Energy = 0.49999687, Error = 6.262406e-04%
+
+Expectation value comparison
+
+<x>   : Numerical = -0.000000, Analytical = 0.000000
+<x^2> : Numerical = 0.499975, Analytical = 0.500000
+<p>   : Numerical = -0.000000e+00, Analytical = 0.000000e+00
+<p^2> : Numerical = 0.499925, Analytical = 0.500000
+
+Uncertainty comparison
+
+Delta x : Numerical = 0.707089, Analytical = 0.707107
+Delta p : Numerical = 0.707054, Analytical = 0.707107
+Delta x Delta p : Numerical = 0.499950, Analytical = 0.500000
+hbar/2 = 0.500000
+
+Percentage errors
+
+<x>       error = 6.666889e-14
+<x^2>     error = 0.005021%
+<p>       error = 0.000000e+00
+<p^2>     error = 0.015059%
+Delta x   error = 0.002510%
+Delta p   error = 0.007530%
+Delta x Delta p error = 0.010040%
+
+Energy comparison
+
+n=0: Numerical=0.499987, Analytical=0.500000, Error=0.002510%
+n=1: Numerical=1.499937, Analytical=1.500000, Error=0.004183%
+n=2: Numerical=2.499837, Analytical=2.500000, Error=0.006523%
+n=3: Numerical=3.499687, Analytical=3.500000, Error=0.008930%
+n=4: Numerical=4.499498, Analytical=4.500000, Error=0.011155%
