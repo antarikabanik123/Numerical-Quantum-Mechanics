@@ -75,10 +75,11 @@ The infinite square well is defined by
 
 
 $$
-\begin{aligned}
-V(x) &= 0, && 0<x<L \\
-V(x) &= \infty, && \text{otherwise}
-\end{aligned}
+V(x) = 0,\quad 0<x<L
+$$
+
+$$
+V(x) = \infty,\quad \text{otherwise}
 $$
 
 The wavefunction must satisfy the boundary conditions
