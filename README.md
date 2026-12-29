@@ -107,14 +107,14 @@ n=1,2,3,\ldots
 ```
 
 The analytical wavefunctions are
-
+```math
 $$
 \psi_n(x)
 =
 \sqrt{\frac{2}{L}}
 \sin\left(\frac{n\pi x}{L}\right)
 $$
-
+```
 ---
 
 ## Numerical Setup
@@ -351,7 +351,7 @@ This demonstrates the convergence of the finite-difference numerical solution.
 # 6. Harmonic Oscillator Wavefunctions
 
 The analytical harmonic-oscillator wavefunctions have the form
-
+```math
 $$
 \psi_n(x)
 =
@@ -360,7 +360,7 @@ $$
 e^{-x^2/2}
 H_n(x)
 $$
-
+```
 for the dimensionless system used in this project, where `H_n(x)` represents the Hermite polynomial.
 
 The numerical wavefunctions were obtained directly from the eigenvectors of the Hamiltonian matrix.
@@ -416,13 +416,13 @@ The numerical results were:
 | `ΔxΔp` | 0.499950 | 0.500000 | 0.010040% |
 
 The uncertainty product is extremely close to the Heisenberg lower bound:
-
+```math
 $$
 \Delta x\Delta p
 =
 \frac{\hbar}{2}
 $$
-
+```
 for the ground state.
 
 Thus, the harmonic oscillator ground state is a **minimum-uncertainty state**.
